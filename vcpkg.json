@@ -1,0 +1,9 @@
+{
+  "name": "curl-hpp",
+  "version-string": "0.1.0",
+  "description": "Header-only C++17 wrapper for libcurl",
+  "dependencies": [
+    "curl",
+    "doctest"
+  ]
+}
